@@ -24,7 +24,7 @@
     "node": ">=18.0.0"
   },
   "scripts": {
-    "test": "node --test test/*.test.mjs",
+    "test": "node --test",
     "start": "node server/mcp-server.mjs",
     "doctor": "node bin/cli.mjs doctor"
   },
