@@ -1,0 +1,57 @@
+{
+  "name": "codex-guard-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency cross-platform MCP server & Triple-Lock zero-API-billing guardrail for local OpenAI Codex CLI (ChatGPT Plus/Pro/Team OAuth only).",
+  "type": "module",
+  "bin": {
+    "codex-guard-mcp": "./bin/cli.mjs"
+  },
+  "exports": {
+    ".": "./lib/triple-lock.mjs",
+    "./server": "./server/mcp-server.mjs"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "server/",
+    "assets/",
+    "README.md",
+    "README.zh-CN.md",
+    "README.ja.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "start": "node server/mcp-server.mjs",
+    "doctor": "node bin/cli.mjs doctor"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "codex",
+    "openai-codex",
+    "claude-code",
+    "cursor",
+    "windsurf",
+    "openai",
+    "chatgpt-plus",
+    "code-review",
+    "guardrails",
+    "circuit-breaker",
+    "ai-agent",
+    "zero-dependencies"
+  ],
+  "author": "jefferyjfy",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jefferyjfy/codex-guard-mcp.git"
+  },
+  "homepage": "https://github.com/jefferyjfy/codex-guard-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/jefferyjfy/codex-guard-mcp/issues"
+  }
+}
