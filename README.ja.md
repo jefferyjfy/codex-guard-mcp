@@ -7,8 +7,8 @@
 <h1 align="center">codex-guard-mcp</h1>
 
 <p align="center">
-  <strong>外部依存ゼロ・クロスプラットフォーム対応のローカル OpenAI Codex CLI 用 MCP サーバー＆「トリプルロック（Triple-Lock）」API 課金防止ガードレール。</strong><br/>
-  Claude Code・Cursor・Windsurf・Antigravity から既存の ChatGPT Plus / Pro / Team サブスクリプション版 Codex CLI を安全に連携し、意図しない API キー課金や有料 Credits 超過を防ぎます。
+  <strong>ChatGPT Plus / Pro の枠だけで、Claude Code や Cursor からローカルの Codex CLI を安全に呼び出す MCP サーバー。</strong><br/>
+  シェルや <code>.env</code> に残った API キー環境変数を自動で外し、サブスク枠が溢れる前に停止するので、意図しないクレジットカード課金を心配せずクロスモデルレビューができます。
 </p>
 
 <p align="center">

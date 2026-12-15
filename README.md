@@ -7,8 +7,8 @@
 <h1 align="center">codex-guard-mcp</h1>
 
 <p align="center">
-  <strong>Zero-dependency MCP server &amp; Triple-Lock zero-API-billing guardrail for your local OpenAI Codex CLI.</strong><br/>
-  Let Claude Code, Cursor, Windsurf, or Antigravity collaborate with local Codex using your existing ChatGPT Plus / Pro / Team subscription — with deterministic protection against accidental credit-card API billing or paid Credits spillover.
+  <strong>Call your local OpenAI Codex CLI from Claude Code or Cursor — using only your ChatGPT Plus/Pro plan.</strong><br/>
+  Automatically strips stray API keys from your environment and stops before your subscription quota overflows, so cross-model code review never surprises your credit card.
 </p>
 
 <p align="center">

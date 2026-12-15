@@ -7,8 +7,8 @@
 <h1 align="center">codex-guard-mcp</h1>
 
 <p align="center">
-  <strong>零依赖、跨平台的本地 OpenAI Codex CLI MCP 桥接服务与「三重防扣费安全锁」守卫。</strong><br/>
-  让 Claude Code、Cursor、Windsurf 或 Antigravity 安全协同你本地已有的 ChatGPT Plus / Pro / Team 订阅版 Codex CLI，确定性杜绝意外触发 API Key 信用卡计费或付费 Credits 溢出扣费。
+  <strong>让 Claude Code 和 Cursor 放心调用本地 Codex CLI——只花你的 ChatGPT Plus/Pro 订阅额度，绝不误扣 API 账单。</strong><br/>
+  每次调用自动清掉终端里残留的 API Key 环境变量，并在订阅额度快见底前主动刹车，安心做双模型交叉 Code Review。
 </p>
 
 <p align="center">
